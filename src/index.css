@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(1100px 700px at 15% -10%, #262a55 0%, transparent 60%),
+    radial-gradient(900px 600px at 110% 10%, #1c2f3e 0%, transparent 55%), #14152a;
+  color: #f4f1e8;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid #5fd9c4;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
